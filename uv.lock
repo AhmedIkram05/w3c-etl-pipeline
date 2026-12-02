@@ -388,7 +388,7 @@ wheels = [
 
 [[package]]
 name = "apache-airflow-providers-openlineage"
-version = "2.21.0"
+version = "2.21.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "apache-airflow" },
@@ -398,9 +398,9 @@ dependencies = [
     { name = "openlineage-integration-common" },
     { name = "openlineage-python" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ef/0a/88fabacbcd2199d554656c50b1071acaf53f571d2e1267479b415702518f/apache_airflow_providers_openlineage-2.21.0.tar.gz", hash = "sha256:915a017dcd607b8c25a44e228360da9d69eb9930ea68c82432386c425bb69770", size = 374742, upload-time = "2026-11-01T18:27:19.543Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a5/cb/0bfd8572ff4cdd4b42a6758142c59a249ff8759930713758a1e4f4a130db/apache_airflow_providers_openlineage-2.21.1.tar.gz", hash = "sha256:03837cea2832ccec28c5b1b58a95be648e0a2434aa54f9891b4ab4b3b9bab156", size = 399035, upload-time = "2026-11-23T19:16:59.861Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3b/5a/9a7c66bb55b999796ee544573b5df53125942619c13402b40f5d1ed2f540/apache_airflow_providers_openlineage-2.21.0-py3-none-any.whl", hash = "sha256:accc0cad751502247b8de657545bd59736ab0dcf4919f9ac4e231e9357b668d5", size = 132278, upload-time = "2026-11-01T18:27:17.139Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/f1/28b0c17ac78538d731cc259f13ee167ca5c71b6c949a1b56f5330302d333/apache_airflow_providers_openlineage-2.21.1-py3-none-any.whl", hash = "sha256:568e2e440e524f1f3c543a053118f18d36b844e2377575b3b887c33e96e1a9e2", size = 132281, upload-time = "2026-11-23T19:16:33.436Z" },
 ]
 
 [[package]]
@@ -3649,7 +3649,7 @@ requires-dist = [
     { name = "apache-airflow-providers-apache-spark", marker = "extra == 'test'", specifier = "==4.11.3" },
     { name = "apache-airflow-providers-databricks", marker = "extra == 'airflow'", specifier = "==7.24.0" },
     { name = "apache-airflow-providers-databricks", marker = "extra == 'test'", specifier = "==7.24.0" },
-    { name = "apache-airflow-providers-openlineage", marker = "extra == 'airflow'", specifier = ">=2.21.0,<3" },
+    { name = "apache-airflow-providers-openlineage", marker = "extra == 'airflow'", specifier = ">=2.21.1,<3" },
     { name = "azure-storage-blob", specifier = ">=12.31.1" },
     { name = "bandit", marker = "extra == 'dev'", specifier = "==1.9.4" },
     { name = "dbt-core", marker = "extra == 'dbt'", specifier = "==1.11.17" },
