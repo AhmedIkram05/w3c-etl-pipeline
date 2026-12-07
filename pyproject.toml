@@ -14,7 +14,7 @@ dependencies = [
     "geoip2==5.4.0",
     "maxminddb==3.3.0",
     "deltalake==1.7.0",
-    "pandas==3.1.1",
+    "pandas==3.1.2",
     "prometheus-client>=0.26.0,<1.0",
     "psycopg2-binary>=2.9.13,<3.0",
     "pyarrow==26.0.1",
@@ -50,7 +50,7 @@ dbt = [
 spark = [
     "geoip2==5.4.0",
     "maxminddb==3.3.0",
-    "pandas==3.1.1",
+    "pandas==3.1.2",
     "pyarrow==26.0.1",
     "user-agents==2.2.0",
 ]
@@ -69,11 +69,11 @@ dev = [
     "bandit==1.9.4",
     "mypy==1.14.0",
     "ruff==0.17.6",
-    "sqlfluff==4.5.0",
+    "sqlfluff==4.6.0",
     "types-PyYAML==6.0.12.20261103",
     "types-python-dateutil==2.9.0.20261122",
     "types-requests==2.33.0.20261030",
-    "uv==0.13.10",
+    "uv==0.13.12",
 ]
 
 [tool.ruff]
