@@ -24,7 +24,7 @@ ua-parser-builtins==202610
 geoip2==5.4.0
 maxminddb==3.3.0
 requests==2.34.2
-pandas==3.1.1
+pandas==3.1.2
 pyarrow==26.0.1
 psycopg2-binary>=2.9.13,<3.0
 # Delta-log reader used by plugins/operators/export_dimensions.py; the image
