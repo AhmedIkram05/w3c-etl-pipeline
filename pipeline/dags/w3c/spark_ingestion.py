@@ -19,7 +19,7 @@ Spark Cluster
 - Master: ``spark://spark-master:7077``
 - Delta Lake 4.0.1 via ``spark.jars.packages`` (resolved by Ivy on the
   Airflow worker at runtime).
-- PySpark 4.0.2 on the Airflow worker for RPC compatibility.
+- PySpark 4.0.5 on the Airflow worker for RPC compatibility.
 
 GeoLite2 Setup
 --------------

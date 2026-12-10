@@ -1,7 +1,7 @@
 [project]
 name = "w3c-etl-pipeline"
 version = "3.0.0"
-description = "Spark → PostgreSQL → dbt pipeline for IIS W3C web log analytics"
+description = "W3C web logs ETL: Databricks DLT → Azure SQL and local Spark → PostgreSQL, remodelled with dbt"
 # PySpark 4.0 does not support 3.14+, so the upper bound is a real constraint,
 # not decoration: declaring it turns "why will the suite not import" into a
 # resolver error.
