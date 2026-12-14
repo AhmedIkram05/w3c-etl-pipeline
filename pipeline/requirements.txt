@@ -22,7 +22,7 @@ sqlalchemy>=1.4.54,<2.0
 
 # Data freshness probe dependencies
 prometheus-client>=0.26.0,<1.0
-pymssql>=2.4.6,<3.0
+pymssql>=2.4.7,<3.0
 
 # Delta reader for the dimension export. Reads Silver through _delta_log so a
 # backfill's superseded Parquet files cannot leak stale geo rows into the SCD2
