@@ -1,39 +1,6 @@
-user-agents==2.2.0
-# Pin the parser data: ua-parser-builtins updates change browser/OS labels,
-# which are a published dashboard contract.
-ua-parser==1.0.2
-ua-parser-builtins==202610
-requests==2.34.2
-azure-storage-blob>=12.31.1
--r requirements-dbt.txt
-# Airflow runtime providers + the Spark client the submit operator drives.
-# These used to be piped in by the image build outside every manifest, which
-# made them invisible to dependabot and to tests/test_dependency_pins.py.
-apache-airflow-providers-apache-spark==4.11.3
+# pipeline dependencies - synced with pyproject.toml extras [airflow, dbt]
+# keep alphabetized for maintainability
 apache-airflow-providers-databricks==7.26.0
-pyspark==4.0.5
-psycopg2-binary>=2.9.13,<3.0
-# pyodbc pinned to the 5.4.x/5.5.x line (>=5.4.0,<5.6).
-pyodbc>=5.4.0,<5.6
-# SQLAlchemy follows the base image: apache-airflow 2.11.2 requires
-# sqlalchemy<2.0,>=1.4.36. Pinning 2.1.x here installed a version Airflow
-# does not support.
-sqlalchemy>=1.4.54,<2.0
-
-# Data freshness probe dependencies
-prometheus-client>=0.26.0,<1.0
-pymssql>=2.4.7,<3.0
-
-# Delta reader for the dimension export. Reads Silver through _delta_log so a
-# backfill's superseded Parquet files cannot leak stale geo rows into the SCD2
-# dimension (pd.read_parquet bypasses the log).
-deltalake==1.7.0
-
-# Data lineage — OpenLineage events emitted to self-hosted Marquez
-# (see pipeline/lineage/docker-compose.lineage.yaml).
-# Provider capped <3: the 3.x line tracks Airflow 3. The base image is
-# apache/airflow:2.11.2, which satisfies the 2.x providers (>=2.11.0).
-# openlineage-dbt provides the `dbt-ol` wrapper used by w3c_dbt_marts;
-# its latest accepts dbt-core>=1.0.0, so the pinned dbt line is fine.
-apache-airflow-providers-openlineage>=2.21.1,<3
+apache-airflow-providers-openlineage>=2.21.2,<3
 openlineage-dbt>=1.56.0
+pymssql>=2.4.7,<3.0
