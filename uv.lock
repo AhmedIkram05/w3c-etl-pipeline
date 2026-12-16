@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12, <3.14"
 resolution-markers = [
     "python_full_version >= '3.13' and sys_platform == 'win32'",
@@ -1569,8 +1569,8 @@ name = "httpcore2"
 version = "2.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "h11" },
-    { name = "truststore" },
+    { name = "h11", marker = "sys_platform != 'emscripten'" },
+    { name = "truststore", marker = "sys_platform != 'emscripten'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/c0/61/afa9d6b7452f9eca73f73d45324eb0bb52f098fd5e6049bf6b8263be9b4e/httpcore2-2.16.0.tar.gz", hash = "sha256:c72cd0413563b17e1cd8354677dff887466f8ec2551679759e93126534428643", size = 69886, upload-time = "2026-10-21T07:09:45.31Z" }
 wheels = [
@@ -2822,26 +2822,26 @@ wheels = [
 
 [[package]]
 name = "pymssql"
-version = "2.4.6"
+version = "2.4.8"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/70/86/ec7658cf5ff34dbe6f9e631db252b6f22bd39129af105c489f64754836c1/pymssql-2.4.6.tar.gz", hash = "sha256:2399f7dabcbacd56f10337f353a885a0954be611f6ec8da0e9a5d0f6f0311e0f", size = 213011, upload-time = "2026-10-27T02:53:50.798Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/f8/c0184b329151086575faa0e18562c59f8d9c2eec825aa93f6cab30925696/pymssql-2.4.8.tar.gz", hash = "sha256:c686193b82d094f387ebaae000dbf3b88331d0ddc9f80729487d639cbdf08b13", size = 254754, upload-time = "2026-12-14T02:33:31.59Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a6/ee/0f7da0b75041f3700839499a7b579688d5569f2e93fbf88712addf4917d0/pymssql-2.4.6-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:c5d8ccef171b335e6ed3da4689f113a5cdbcce738ea5f1870cc7c71f763a0f8d", size = 3230920, upload-time = "2026-10-27T02:52:35.016Z" },
-    { url = "https://files.pythonhosted.org/packages/4e/69/20fa7c64b5f826919381e47af5e4539f1581d592707bf43b3bf81c81f6ad/pymssql-2.4.6-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:ed10c66ed9c1ec2964480c0ab2daeb4f6b6a6ee261a0e42abe45a74465cdad67", size = 2998868, upload-time = "2026-10-27T02:52:36.256Z" },
-    { url = "https://files.pythonhosted.org/packages/65/60/d0cb02444abd419268a226769d66398834ea635e8443508d736a4bf03a15/pymssql-2.4.6-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d6ea24c9983543db3dd33c5806ce0425d741a3e2104090e8962c9901803ef653", size = 3102143, upload-time = "2026-10-27T02:52:37.773Z" },
-    { url = "https://files.pythonhosted.org/packages/42/f9/5c561c35a0be1e234f16658b9a76e5adacbe0a77c91d93390ba5ab3e5ca5/pymssql-2.4.6-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:dd1e5a1af9508033ef14bb8d074cfbf6cf2a4e04aab09207e63c9d4b37e3c485", size = 3278701, upload-time = "2026-10-27T02:52:38.988Z" },
-    { url = "https://files.pythonhosted.org/packages/40/55/c9c6f537863399437d22a13bc3472da82638dcde9ac554ee99fb0545593e/pymssql-2.4.6-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:e31e9a10196b39d9b0645009b122dc1e18458b84e93e3789febd9f3720e11054", size = 4492333, upload-time = "2026-10-27T02:52:40.49Z" },
-    { url = "https://files.pythonhosted.org/packages/d5/ad/d3870696da44fb126fdd473f890c048ae4f2cf6e46df5abebb9fe4c8d3a4/pymssql-2.4.6-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:afee0c02cf275cda2b7498e1019a938a00e8765b08cec71634a1fd45757b900e", size = 4228007, upload-time = "2026-10-27T02:52:42.229Z" },
-    { url = "https://files.pythonhosted.org/packages/bc/70/cce95b45f6f0d214ebc1a368e7088ac86e86cae638e51210bbb03f3c92dd/pymssql-2.4.6-cp312-cp312-win_amd64.whl", hash = "sha256:f1b1d1a67a447e995f9588018170fe3c940f74dd8703b829edaf7dc332debd32", size = 2316243, upload-time = "2026-10-27T02:52:43.792Z" },
-    { url = "https://files.pythonhosted.org/packages/31/b2/1b4556be296c5fd2aafaec2f2df53479c22c718db2ce9e956c983fddb0a7/pymssql-2.4.6-cp312-cp312-win_arm64.whl", hash = "sha256:786eedbef791a9faf445a83020826254f7d12fcf2cd453328399867de1fa162a", size = 1839928, upload-time = "2026-10-27T02:52:45.237Z" },
-    { url = "https://files.pythonhosted.org/packages/9e/76/710e8cd697871ea43da3cafac4fc7e86ee3da9ba3d80063947ca8565adf0/pymssql-2.4.6-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:ce1b67bce86d0572f7be8e5e63520384128b3372d33f68995415aa46f08b7ef0", size = 3235014, upload-time = "2026-10-27T02:52:46.565Z" },
-    { url = "https://files.pythonhosted.org/packages/88/20/76c381d2edfa87b2a83e64b93891a0fa496f521727a85961b9218d6e17d8/pymssql-2.4.6-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:58bc76bfa786042ed82ccb66f9032cfc3c28ebb99ce5c366b93b232577c2adb2", size = 3004184, upload-time = "2026-10-27T02:52:47.984Z" },
-    { url = "https://files.pythonhosted.org/packages/f7/da/6ea8b768c9fa4050c7a5f4deb52076a8f7042cb422279e7b8f1dfd238ef7/pymssql-2.4.6-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:aef754ebb8c08ddfde02e67f5af04a186bccd10351ab772de8cefa75df68dcbb", size = 3101530, upload-time = "2026-10-27T02:52:49.161Z" },
-    { url = "https://files.pythonhosted.org/packages/4d/25/1abe10b22255df537786227a3e3753775b0af77a858d499ab3a40b5f1f7d/pymssql-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:4bfb91d65576ac7a7df91c62d976357827dadd9894fd4ba62d78f8cc040a5540", size = 3278294, upload-time = "2026-10-27T02:52:50.441Z" },
-    { url = "https://files.pythonhosted.org/packages/a9/61/3f50631191d73515921eba30daaef8e2ea64a7c5d286ca5f03ee9cf108f5/pymssql-2.4.6-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:e2f8782c4320ffc28bd3abdb14b9bf968eea26f3ebfba1397023d9f3dec20549", size = 4491947, upload-time = "2026-10-27T02:52:51.773Z" },
-    { url = "https://files.pythonhosted.org/packages/35/44/faeb38fa0d11adaf6ee80e818d34059d62b3ce326500521bbd3f9ef8c238/pymssql-2.4.6-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:44bd7fdacba391c9938588c24f9190c083a04ce47fa21cb32531dad6dc303a00", size = 4227600, upload-time = "2026-10-27T02:52:53.025Z" },
-    { url = "https://files.pythonhosted.org/packages/4e/35/556c317f18f36ae714efffc94dc972e003088158890e5deb3e1c908d3f6f/pymssql-2.4.6-cp313-cp313-win_amd64.whl", hash = "sha256:e4ff7d8c1adbbace3591c021149ddb8fcd82697eb2cf75dfab627b8df846b06a", size = 2315770, upload-time = "2026-10-27T02:52:54.717Z" },
-    { url = "https://files.pythonhosted.org/packages/99/0f/94638bb0ee7064250abe0d7f148e74cd8c759f4108ffbd663a189814616b/pymssql-2.4.6-cp313-cp313-win_arm64.whl", hash = "sha256:a9d66b0c6a4c0210c3e1b6c2054be71e0b85f2dc673eda27602fe6856a401c20", size = 1839188, upload-time = "2026-10-27T02:52:56.139Z" },
+    { url = "https://files.pythonhosted.org/packages/46/5e/3d233008b3dffd227581c4530f123e13823c76d6e42706e98fd40c744b7d/pymssql-2.4.8-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:882a46fe218d81fe04bd87274d5e6381b8a6a5dfa509c0aac62d0e0daa00aa3a", size = 3372102, upload-time = "2026-12-14T02:32:04.415Z" },
+    { url = "https://files.pythonhosted.org/packages/80/9b/1f6dc091cd816746860d3416a928d2f36191c37e15c23b73116b3628ae5a/pymssql-2.4.8-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:44bd5ca3efb239d9f08aeddffa60f321e8cfb8b5099372d0052fec2a2b94bb78", size = 3149161, upload-time = "2026-12-14T02:32:06.761Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/25/19f7aebc6408d22ee22b3f8856da0a498ca4bd4ddc6a704dbe338c64403a/pymssql-2.4.8-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:379796c23ceb73344eb07718db00aa23ab81f35dd4d3a87a946298fbbe985d84", size = 3156731, upload-time = "2026-12-14T02:32:08.273Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/dc/529c955b23b1a4e78d4e71f8940ef10b8a555c137ca1f9a0b92a89a64fd3/pymssql-2.4.8-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:84ad2fab1963f66641e7d9fc3d2b7e224c1e0d13108215b01de54c7b3c5712bc", size = 3334865, upload-time = "2026-12-14T02:32:09.764Z" },
+    { url = "https://files.pythonhosted.org/packages/13/85/6082d925ed167f74797d059653695577770fd1a5038fcc37436f08b5e64a/pymssql-2.4.8-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:2ee832cbf634e3a4ecdf22e930fcc2e43514d83e3cad564b6686a719934c637a", size = 4553122, upload-time = "2026-12-14T02:32:11.403Z" },
+    { url = "https://files.pythonhosted.org/packages/07/8f/f750fcf4522e019ce2284e838f35b286583a34a6278fb97c00739725129a/pymssql-2.4.8-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:974bc7974b85e10c833afc8b717535ca0dd5410a9144070c53374337172de6a5", size = 4291196, upload-time = "2026-12-14T02:32:12.909Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/00/3aed110df0b4532f40833f121238ea415dca3c0c6f54ca6cdf4348b965b1/pymssql-2.4.8-cp312-cp312-win_amd64.whl", hash = "sha256:6e9441c94246a87364ad32e5eed92f77fb00f273287fd587376b51304e827018", size = 2466051, upload-time = "2026-12-14T02:32:14.671Z" },
+    { url = "https://files.pythonhosted.org/packages/16/2b/6e7e4ebdfc246cf3da5ba664f175ba67a499ba4c7841af8ebaeb867af5be/pymssql-2.4.8-cp312-cp312-win_arm64.whl", hash = "sha256:22b5d2698bff781ca3933021632ea08a22ec10ac4e75d51055fb8e25ce510888", size = 1885536, upload-time = "2026-12-14T02:32:15.962Z" },
+    { url = "https://files.pythonhosted.org/packages/f6/eb/0d238067ff1ab34fee6c5ecd4ca503c1422f765b92e1d89eb0ca73caaf97/pymssql-2.4.8-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:c0fdfdf84884fbba34281dd28a3319e47097458cb1570b422ac8eacc3f634ba5", size = 3375719, upload-time = "2026-12-14T02:32:17.455Z" },
+    { url = "https://files.pythonhosted.org/packages/55/e3/c6afcf4e8a1a6e95045cc730f3d6c369195fa71bb4c005a8c0a5edaa73c8/pymssql-2.4.8-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:bc22ae2b49871974d43eb54cb1e74cce1462de4722a2b2b5b1541f028c30a948", size = 3153921, upload-time = "2026-12-14T02:32:18.878Z" },
+    { url = "https://files.pythonhosted.org/packages/54/51/e390d6e92473f7b58134e09a1bd5f5d06acec450c8966015a89f999cb57f/pymssql-2.4.8-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:1708861ec6ffba6bd678c51674daab309ef2efda84d8bd9e7219240eef372c6b", size = 3156340, upload-time = "2026-12-14T02:32:20.201Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/11/d1dfca50bd53e4878d6cd24a25e0819a42b69cbb8288f459aaa3ca61dfe6/pymssql-2.4.8-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fa8dfdb87ba77430d47a16cc7f53c7ed9248783ac72511b0dd7843780692abf1", size = 3334402, upload-time = "2026-12-14T02:32:21.629Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/cb/b3ef858f6709ddf0cdcf3e3a88ff307b2ee626bc768d44d596d54c160a7d/pymssql-2.4.8-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:33df267e44bf0c5925ccf6691cbe67a159c9cbfdcf2c231d160e660e979994bb", size = 4552831, upload-time = "2026-12-14T02:32:23.121Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/cb/210f735cb11e44ffe197dad17fedac338a8fae40ddfa53040ad275b7b585/pymssql-2.4.8-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:60638b4c644a0b54f541cad701883971a29e4c719eb037c6e5ab687ac6aebf1a", size = 4290176, upload-time = "2026-12-14T02:32:24.955Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/08/04ca2a2fe4e419264dad4ac9f806da33c9632ac998eb5ee59a1af2196404/pymssql-2.4.8-cp313-cp313-win_amd64.whl", hash = "sha256:7f29f1eee96157516db6c552132b50dd9baf08aa7501f12ce92c42a4ee3ef984", size = 2466045, upload-time = "2026-12-14T02:32:26.687Z" },
+    { url = "https://files.pythonhosted.org/packages/35/42/e7b178a7f634a9937363ab0d316708fb70484d4784156c2573a8b18aa741/pymssql-2.4.8-cp313-cp313-win_arm64.whl", hash = "sha256:4c1c63a688027434aef1280955fbb7a036040e00846ff85627139116d1512984", size = 1885133, upload-time = "2026-12-14T02:32:29.066Z" },
 ]
 
 [[package]]
@@ -3670,7 +3670,7 @@ requires-dist = [
     { name = "psycopg2-binary", specifier = ">=2.9.13,<3.0" },
     { name = "pyarrow", specifier = "==26.0.1" },
     { name = "pyarrow", marker = "extra == 'spark'", specifier = "==26.0.1" },
-    { name = "pymssql", specifier = ">=2.4.6,<3.0" },
+    { name = "pymssql", specifier = ">=2.4.7,<3.0" },
     { name = "pyodbc", specifier = ">=5.4.0,<5.6" },
     { name = "pyspark", marker = "extra == 'airflow'", specifier = "==4.0.5" },
     { name = "pyspark", marker = "extra == 'test'", specifier = "==4.0.5" },
