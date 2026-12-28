@@ -1,6 +1,6 @@
 # pipeline dependencies - synced with pyproject.toml extras [airflow, dbt]
 # keep alphabetized for maintainability
-apache-airflow-providers-databricks==7.26.0
+apache-airflow-providers-databricks==7.27.0
 apache-airflow-providers-openlineage>=2.21.2,<3
 openlineage-dbt>=1.56.0
 pymssql>=2.4.8,<3.0
