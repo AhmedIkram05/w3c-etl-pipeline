@@ -304,13 +304,14 @@ wheels = [
 
 [[package]]
 name = "apache-airflow-providers-databricks"
-version = "7.26.0"
+version = "7.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "apache-airflow" },
     { name = "apache-airflow-providers-common-compat" },
     { name = "apache-airflow-providers-common-sql" },
+    { name = "asgiref" },
     { name = "databricks-sql-connector" },
     { name = "mergedeep" },
     { name = "pandas" },
@@ -318,9 +319,9 @@ dependencies = [
     { name = "requests" },
     { name = "tenacity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a0/ec/6048216d7896f74664574819480443554f468d483adde11cd2f8cd28c866/apache_airflow_providers_databricks-7.26.0.tar.gz", hash = "sha256:07b4c870d11249901ab29094b3c5688b4b665d0919e38b5ab939077c3e6837da", size = 1225240, upload-time = "2026-12-08T20:00:32.042Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1e/ab/a03b852295d78c9a21a98974c5bd5aac0f2dda8c745eb10a5ac97d1e56e6/apache_airflow_providers_databricks-7.27.0.tar.gz", hash = "sha256:9734fa3b3a5394745ca141daf4a0b7364e3619bbc72e325bbed5275a70ce2fd8", size = 1250416, upload-time = "2026-12-23T23:33:35.872Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/54/e4/c44330c3c61ed8797d4b4519fd2fe3dfa3e777f3815773bd77da6303cd6f/apache_airflow_providers_databricks-7.26.0-py3-none-any.whl", hash = "sha256:818407fb5fc428339eee6dc5b820f6d09a995e49375ce63eee7200ce05934ee2", size = 171776, upload-time = "2026-12-08T19:59:51.083Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/e6/cef92c924f515a1671d261f167557ad8dfc4a853d3b50f42d38eb64d9720/apache_airflow_providers_databricks-7.27.0-py3-none-any.whl", hash = "sha256:0c10d5caa56c29cab912a7890aaf9ec43f12d584eaa0875637dd2487f5a4754f", size = 184946, upload-time = "2026-12-23T23:32:49.296Z" },
 ]
 
 [[package]]
@@ -3649,8 +3650,8 @@ requires-dist = [
     { name = "apache-airflow", marker = "extra == 'test'", specifier = ">=2.11.2,<3.0" },
     { name = "apache-airflow-providers-apache-spark", marker = "extra == 'airflow'", specifier = "==4.11.3" },
     { name = "apache-airflow-providers-apache-spark", marker = "extra == 'test'", specifier = "==4.11.3" },
-    { name = "apache-airflow-providers-databricks", marker = "extra == 'airflow'", specifier = "==7.26.0" },
-    { name = "apache-airflow-providers-databricks", marker = "extra == 'test'", specifier = "==7.26.0" },
+    { name = "apache-airflow-providers-databricks", marker = "extra == 'airflow'", specifier = "==7.27.0" },
+    { name = "apache-airflow-providers-databricks", marker = "extra == 'test'", specifier = "==7.27.0" },
     { name = "apache-airflow-providers-openlineage", marker = "extra == 'airflow'", specifier = ">=2.21.1,<3" },
     { name = "apache-airflow-providers-openlineage", marker = "extra == 'airflow'", specifier = ">=2.21.2,<3" },
     { name = "azure-storage-blob", specifier = ">=12.31.1" },
