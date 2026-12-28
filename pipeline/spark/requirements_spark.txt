@@ -9,4 +9,4 @@ ua-parser-builtins==202610  # Parser data; updates change classifications
 geoip2==5.4.0            # Local GeoLite2 City database lookups
 maxminddb==3.3.0         # MaxMind DB reader backend
 pandas==3.1.2            # Silver Delta reader in export_dimensions.py
-pyarrow==26.0.1          # Parquet backend for pandas Delta read
+pyarrow==27.0.0          # Parquet backend for pandas Delta read
